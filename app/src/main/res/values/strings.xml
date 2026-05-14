@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Cine Movie</string>
+    <string name="count">Count +1</string>
+    <string name="tentang_aplikasi">Tentang Aplikasi</string>
+    <string name="kembali">Kembali</string>
+    <string name="about">Cine Movie adalah aplikasi watchlist movie sederhana yang dibuat menggunakan Jetpack Compose.Aplikasi ini dibuat untuk menyimpan daftar filmfavorit pengguna.</string>
+    <string name="pesan_hapus">Hapus movie ini?</string>
+    <string name="tombol_hapus">Hapus</string>
+    <string name="tombol_batal">Batal</string>
+    <string name="list">Tampilan list</string>
+    <string name="grid">Tampilan grid</string>
+    <string name="judul_kosong">Judul tidak boleh kosong.</string>
+    <string name="genre_kosong">Genre tidak boleh kosong.</string>
+    <string name="rating_kosong">Rating tidak boleh kosong.</string>
+</resources>
